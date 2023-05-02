@@ -21,7 +21,7 @@ There is a robotic competition organised in the KLETECH University. The Competit
 |14 | How much the device should cost? | Machine should be made within 4000 Rupees. | Constraint|
 |15 | How the device should function? | Device should take input from user and hit the the striker accordingly. | Constraint|
 
-###1.2 Basic Survey and Requirements
+### 1.2 Basic Survey and Requirements
 
 |serial no. |Observation from Surveys |Requirements| 
 |-----------|-------------------------|------------|
