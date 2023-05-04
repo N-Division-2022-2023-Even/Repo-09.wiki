@@ -11,7 +11,7 @@
 |   |     |2.https://www.irjet.net/|
 |    |    |3.https://youtu.be/iUgtXkB6mYc|
 |   |    |4.https://youtu.be/ilGIZWJaz9I|
-|1420|mallikarjun|1.https://www.researchgate.net/publication/350829726_Carrom_Playing_Robot_with_Automatic_Shot_Selection
+|1420|mallikarjun|
 |    |  |2.https://www.quickcompany.in/patents/carrom-coin-design-for-carrom-robot
 |    |    |3.https://www.academia.edu/44265570/IRJET_Automated_Carrom_Bot
 |     |  |4.https://youtu.be/18IkxVzs_Zk
