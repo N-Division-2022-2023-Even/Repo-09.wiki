@@ -41,7 +41,7 @@ Step 1: Prepare list of design objectives
 |03 | Machine should have a good User-Interface.
 |04 | It should be controlled with the help of a remote control.
 ### problem definition 1.1
-
+We have to design a semi-automated which should hit the striker according to input given by the user and it should have a good use-interface which should be portable in the end it should be remote controlled.
 
 ### 1.4 Identify Constraints
 Step 1: Prepare a list of design constraints
@@ -52,8 +52,9 @@ Step 1: Prepare a list of design constraints
 |02|The device should run on direct power supply.|
 |03|The device should take input and then hit striker accordingly.|
 |04|The device should work continuously for 3 hours.|
-|05|The device should be made within 4000 rupees|
-
+|05|The device should be made within 5000 rupees|
+### problem definition 1.2
+We have to design a device which should have 35 inches in length and can be fixed easily on the side of the board and it should run on direct power supply which can take input and hit the striker accordingly and it should work continuously for 3 hours and the budget for the device is ₹5000.
 ###1.5 Establish Functions
 
 Step 1: Prepare a list of design functions
