@@ -35,11 +35,13 @@ There is a robotic competition organised in the KLETECH University. The Competit
 Step 1: Prepare list of design objectives
 |Sl.No | Objectives|
 |------| ----------|
-|01 | The Device should be Semi-automatic.
+|01 | The Device sh0uld be Semi-automatic.
 |03 | The device should be able to hit the striker according to input given by the user.
 |02 | The device should be portable.
-|03 | Machine should have a User-Interface.
+|03 | Machine should have a good User-Interface.
 |04 | It should be controlled with the help of a remote control.
+### problem definition 1.1
+
 
 ### 1.4 Identify Constraints
 Step 1: Prepare a list of design constraints
