@@ -9,16 +9,16 @@ There is a robotic competition organised in the KLETECH University. The Competit
 |2|Do you want the device to be portable? | The device should be portable. |Objective|
 |3|What is the main objective of the device? | To strike the striker. |Objective|
 |4|Do you want the machine to have a User-Interface? | User-friendly Interface. |Objective|
-|6|Do you want the device to move on any side of the board? | The machine should be able to slide on any side of the board as per the input given by the user|function|
-|7 | What kind of striking force you need? | Controllable striking impact force. | Function
-|8|What extra features do you need? | Firing of the striker should be done at an angle specified by the user. | Function|
-|9 | Do you want to display scores in score board? | Device should display the scoreboard. | Function|
-|10| Do you want alerting mechanism in the machine? | Yes, the Machine should alert on scoring every single point. | Function|
-|11 | What should be the size or dimensions of the device? | It should be of 35 inches in length and should easily fit on any side of the board. | Constraint|
-|12 | Should device run on battery or on direct supply? | It should not be battery operated. | Constraint|
-|13 | For how many continuous hours it must work? | Th device should work continuously for 3 hours. | Constraint|
-|14 | How much the device should cost? | Machine should be made within 4000 Rupees. | Constraint|
-|15 | How the device should function? | Device should take input from user and hit the the striker accordingly. | Constraint|
+|6|Do you want the device to move on any side of the board? | The machine should be able to slide on any side of the board. |Function|
+|7|What kind of striking force you need? | Controllable striking impact force. |Function|
+|8|What extra features do you need? | Firing of the striker should be done at an angle specified by the user. |Function|
+|9|Do you want to display scores in score board? | Device should display the scoreboard. |Function|
+|10|Do you want alerting mechanism in the machine? | Yes, the Machine should alert on scoring every single point. |Function|
+|11|What should be the size or dimensions of the device? | It should be of 35 inches in length and should easily fit on any side of the board. |Constraint|
+|12|Should device run on battery or on direct supply? | It should not be battery operated. |Constraint|
+|13|For how many continuous hours it must work? | Th device should work continuously for 3 hours. |Constraint|
+|14|How much the device should cost? | Machine should be made within 4000 Rupees. |Constraint|
+|15|How the device should function? | Device should take input from user and hit the the striker accordingly. |Constraint|
 
 ### 1.2 Basic Survey and Requirements
 
