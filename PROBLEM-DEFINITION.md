@@ -66,7 +66,9 @@ Step 1: Prepare a list of design functions
 |02|Striking impact force of the device should be controllable.|
 |03|The device should be able to fire the striker at different angles(should take user input).|
 |04|The device should alert the user on earning every single point|
-### 
+### problem Definition 1.3:
+We have to design a board which can move on a particular side of the board as per the user input and the force at which the striker is striked should be controllable and the device should be able to strike different angles can be adjusted or controlled by the user and it should have an alert buzzer which beeps on every coin scored.
+
 ### Problem Definition:-
 
 Design a semi-automatic carrom playing robot, which is able to strike a carrom striker at specified angle with specified impact force, it should be portable and user-friendly. Machine should not exceed the length of 35 inches, should be able to fire a single striker at a time, budget to build should not exceed Rs. 5000 and it should work continuously for 3 hours on direct power supply. Machine should alert the user on scoring a every single point.
