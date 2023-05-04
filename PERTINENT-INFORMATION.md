@@ -20,7 +20,7 @@
 |    |    |3.https://issuu.com/irjet/docs/irjet-v7i678
 |    |    |4.https://www.irjet.net/archives/V7/i6/IRJET-V7I6782.pdf
 |1418|rohan|1.https://youtu.be/0rSNukPwh3o
-|    |     |2.https://www.fcodelabs.com/blogs/ai-based-autonomous-carrom-robot
+|    |     |
 
 
 
