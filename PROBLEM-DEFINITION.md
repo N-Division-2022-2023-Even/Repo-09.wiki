@@ -55,6 +55,7 @@ Step 1: Prepare a list of design constraints
 |05|The device should be made within 5000 rupees|
 ### problem definition 1.2
 We have to design a device which should have 35 inches in length and can be fixed easily on the side of the board and it should run on direct power supply which can take input and hit the striker accordingly and it should work continuously for 3 hours and the budget for the device is ₹5000.
+
 ###1.5 Establish Functions
 
 Step 1: Prepare a list of design functions
@@ -65,7 +66,7 @@ Step 1: Prepare a list of design functions
 |02|Striking impact force of the device should be controllable.|
 |03|The device should be able to fire the striker at different angles(should take user input).|
 |04|The device should alert the user on earning every single point|
-
+### 
 ### Problem Definition:-
 
 Design a semi-automatic carrom playing robot, which is able to strike a carrom striker at specified angle with specified impact force, it should be portable and user-friendly. Machine should not exceed the length of 35 inches, should be able to fire a single striker at a time, budget to build should not exceed Rs. 5000 and it should work continuously for 3 hours on direct power supply. Machine should alert the user on scoring a every single point.
