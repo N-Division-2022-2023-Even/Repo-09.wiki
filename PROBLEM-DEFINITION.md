@@ -11,24 +11,22 @@ There is a robotic competition organised in the KLETECH University. The Competit
 |4|Do you want the machine to have a User-Interface? | User-friendly Interface. |Objective|
 |6|Do you want the device to move on any side of the board? | The machine should be able to slide on any side of the board. |Function|
 |7|What kind of striking force you need? | Controllable striking impact force. |Function|
-|8|What extra features do you need? | Firing of the striker should be done at an angle specified by the user. |Function|
+|8|What extra features do you need? | Striking should be done at an specified angle. |Function|
 |9|Do you want to display scores in score board? | Device should display the scoreboard. |Function|
 |10|Do you want alerting mechanism in the machine? | Yes, the Machine should alert on scoring every single point. |Function|
 |11|What should be the size or dimensions of the device? | It should be of 35 inches in length and should easily fit on any side of the board. |Constraint|
-|12|Should device run on battery or on direct supply? | It should not be battery operated. |Constraint|
-|13|For how many continuous hours it must work? | Th device should work continuously for 3 hours. |Constraint|
-|14|How much the device should cost? | Machine should be made within 4000 Rupees. |Constraint|
-|15|How the device should function? | Device should take input from user and hit the the striker accordingly. |Constraint|
+|12|For how many continuous hours it must work? | Th device should work continuously for 3 hours. |Constraint|
+|13|How much the device should cost? | Machine should be made within 4000 Rupees. |Constraint|
 
 ### 1.2 Basic Survey and Requirements
 
 |serial no. |Observation from Surveys |Requirements| 
 |-----------|-------------------------|------------|
-|1.| Weight of Machine | It should be easy to carry and transportable|
-|2.| Number of operations | The machine should work fine for at least 8 to 10 attempts
-|3.| Cost | Machine should be built with minimum budget|
-|4.| Materials to be used | Materials used to build, must be non toxic and light weight|
-|5.| Number of carrom coins to be fired | The machine should fire one carrom coin at a time|
+|1.| Weight of Machine | It should be easy to carry and transportable.|
+|2.| Number of operations | The machine should work fine for at least 8 to 10 attempts.|
+|3.| Cost | Machine should be built with minimum budget.|
+|4.| Materials to be used | Materials used to build, must be non-toxic and light weight.|
+|5.| Number of carrom coins to be fired | The machine should fire one carrom coin at a time.|
 
 ### 1.3 Identifying Client's Objectives
 Step 1: Prepare list of design objectives
@@ -47,13 +45,11 @@ Step 1: Prepare a list of design constraints
 
 |Sl.No|	Constraints|
 |-----|------------|
-|01|The device should be of 35 inches in length and should easily fix on the side of the board|
-|02|The device should run on direct power supply.|
-|03|The device should take input and then hit striker accordingly.|
-|04|The device should work continuously for 3 hours.|
-|05|The device should be made within 5000 rupees|
+|01|The device should be of 35 inches in length and should easily fix on the side of the board.|
+|02|The device should work continuously for 3 hours.|
+|03|The device should be made within 5000 rupees.|
 ### problem definition 1.2
-We have to design a device which should have 35 inches in length and can be fixed easily on the side of the board and it should run on direct power supply which can take input and hit the striker accordingly and it should work continuously for 3 hours and the budget for the device is ₹5000.
+We have to design a device which should have 35 inches in length and can be fixed easily on the side of the board and it should work continuously for 3 hours and the budget for the device is ₹5000.
 
 ###1.5 Establish Functions
 
@@ -63,7 +59,7 @@ Step 1: Prepare a list of design functions
 |-----|---------|
 |01|The Device should move on a particular side of the board as per the user input.|
 |02|Striking impact force of the device should be controllable.|
-|03|The device should be able to fire the striker at different angles(should take user input).|
+|03|The device should be able to fire the striker at different angles.|
 |04|The device should alert the user on earning every single point|
 ### problem Definition 1.3:
 We have to design a board which can move on a particular side of the board as per the user input and the force at which the striker is striked should be controllable and the device should be able to strike different angles can be adjusted or controlled by the user and it should have an alert buzzer which beeps on every coin scored.
