@@ -9,7 +9,7 @@ There is a robotic competition organised in the KLETECH University. The Competit
 |2|Do you want the device to be portable? | The device should be portable. |Objective|
 |3|What is the main objective of the device? | To strike the striker. |Objective|
 |4|Do you want the machine to have a User-Interface? | User-friendly Interface. |Objective|
-|6|Do you want the device to move on any side of the board? | The machine should be able to slide on any side of the board. |Function|
+|6|Do you want the device to move on any side of the board? | The machine should be able to move on any side of the board. |Function|
 |7|What kind of striking force you need? | Controllable striking impact force. |Function|
 |8|What extra features do you need? | Striking should be done at an specified angle. |Function|
 |9|Do you want to display scores in score board? | Device should display the scoreboard. |Function|
